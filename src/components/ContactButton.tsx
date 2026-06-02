@@ -5,7 +5,7 @@ interface ContactButtonProps {
 export default function ContactButton({ className = '' }: ContactButtonProps) {
   return (
     <a
-      href="mailto:anjanisingh7991@gmail.com"
+      href="mailto:anjani26singh@gmail.com"
       id="contact-btn"
       className={`inline-flex items-center justify-center rounded-full font-medium uppercase tracking-widest text-white cursor-pointer
         px-8 py-3 text-xs
