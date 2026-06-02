@@ -4,7 +4,7 @@
 
 ### *Web Designer & AI Automation Developer*
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://anjani-portfolio.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel)]
 [![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.4-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
@@ -237,7 +237,7 @@ MIT — free to fork, learn from, and adapt. If you use this as a base for your 
 
 **Built with obsessive attention to detail by Anjani Singh**
 
-[anjanisingh7991@gmail.com](mailto:anjanisingh7991@gmail.com) · [LinkedIn](https://linkedin.com/in/anjanisingh) · [GitHub](https://github.com/anjanisingh)
+[anjanisingh7991@gmail.com](mailto:anjanisingh7991@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anjani-singh-6bb790261) · [GitHub](https://github.com/Anji-91)
 
 <br/>
 
